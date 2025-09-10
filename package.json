@@ -1,4 +1,13 @@
 {
-  "name": "MyAuth",
-  "packageManager": "yarn@4.7.0"
+  "name": "myauth",
+  "packageManager": "yarn@4.7.0",
+  "dependencies": {
+    "@openauthjs/openauth": "^0.4.3",
+    "sst": "3.17.12",
+    "valibot": "^1.1.0"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-ses": "^3.883.0",
+    "@types/aws-lambda": "8.10.152"
+  }
 }
