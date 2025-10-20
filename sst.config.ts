@@ -12,16 +12,15 @@ export default $config({
           profile: "my_site",
           region: "af-south-1", 
         }
-      } : {}
+      } : {
+        aws : {
+          profile: "my_site",
+          region: "us-east-1"
+        }
+      }
     };
   },
   async run() {
-    new sst.aws.Auth("Auth", {
-      issuer: './src/auth.handler',
-      domain: {
-        name: 'auth.alistairmikeross.com'
-      }
-    });
-
+    await import('./infra/module')
   },
 });

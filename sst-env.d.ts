@@ -9,6 +9,14 @@ declare module "sst" {
       "type": "sst.aws.Auth"
       "url": string
     }
+    "authoriser": {
+      "name": string
+      "type": "sst.aws.Function"
+    }
+    "users": {
+      "name": string
+      "type": "sst.aws.Dynamo"
+    }
   }
 }
 /// <reference path="sst-env.d.ts" />

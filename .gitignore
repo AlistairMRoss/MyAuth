@@ -18,3 +18,5 @@ node_modules
 
 # sst
 .sst
+
+.yarnrc.yml
